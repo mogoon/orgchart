@@ -1,5 +1,9 @@
 # 기구표 메이커 · 조직도
 
+> **이전 안내 (2026-12-22)** — 이 프로젝트는 조직도 앱 저장소 [`mogoon/orgchart-pwa`](https://github.com/mogoon/orgchart-pwa)의 `print.html`로 합쳐졌습니다.
+> 이 저장소의 `index.html`은 https://dir.grooveplay.net/ 으로 보내는 안내 페이지이고, `sw.js`는 예전에 설치된 캐시를 정리합니다.
+> 병합 전 앱 코드는 커밋 `51305ca`에 남아 있으며, 아래 내용은 그 시점의 설명입니다.
+
 조직도·기구표를 만들고 A3/A4 PDF로 출력하는 도구입니다. 서버 없이 정적 파일만으로 동작하는 오프라인 PWA이며, 모든 데이터는 브라우저에만 저장됩니다.
 
 **배포:** https://mogoon.github.io/orgchart/
